@@ -19,28 +19,25 @@ npm install
 ```
 
 Run in development mode (uses `ts-node`):
-
-```powershell
-npm run dev
-```
+ 
 
 Build and run the compiled output:
 
 ```powershell
 npm run build
-node dist/main.js -- --port=8080 --origin=http://example.com
+npm run dev -- --port 8080 --origin http://example.com
 ```
 
 **Usage / CLI options**
 
 - `--port` (number) — Port for the proxy server (overrides `PORT` env var).
 - `--origin` (string) — Origin base URL to forward requests to (overrides `ORIGIN_URL` env var).
-- `--clear` (boolean) — Clear in-memory cache before starting.
+- `--clear-cache` (boolean) — Clear in-memory cache before starting.
 
 Clear cache:
 
 ```powershell
-npm run dev -- --clear
+npm run dev -- --clear-cache
 ```
 
 Notes and assumptions
