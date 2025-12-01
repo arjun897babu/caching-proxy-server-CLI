@@ -1,0 +1,31 @@
+{
+  "name": "caching-proxy-server",
+  "version": "1.0.0",
+  "description": "Simple cache-proxy-server CLI with NodeJS ",
+  "main": "dist/main.js",
+  "bin": {
+    "caching-proxy-server": "dist/main.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npm run build && node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "build": "npx tsc"
+  },
+  "author": "Arjun babu",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "@types/yargs": "^17.0.35",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "yargs": "^18.0.0"
+  }
+}
